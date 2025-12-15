@@ -14,10 +14,13 @@ This script:
 
 ## Installation
 
+Linux
+
 ```bash
 # Clone the repo
-git clone [https://github.com/MrAMS/bazel-cleaner.git](https://github.com/MrAMS/bazel-cleaner.git)
+git clone https://github.com/MrAMS/bazel-cleaner.git
 cd bazel-cleaner
 
 # Make executable
 chmod +x bazel-cleaner.sh
+./bazel-cleaner.sh
